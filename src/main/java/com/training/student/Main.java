@@ -16,7 +16,7 @@ public class Main {
             System.out.println("========== STUDENT MANAGEMENT SYSTEM ==========");
 
             System.out.println("\n========== REGISTER STUDENTS ==========");
-            service.registerStudent(new Student(101, "Vaishnavi", "vaish@gmail.com", "Java", 22));
+            service.registerStudent(new Student(101, "Ravi", "Ravi@gmail.com", "Java", 22));
             service.registerStudent(new Student(102, "Rahul", "rahul@gmail.com", "Angular", 23));
             service.registerStudent(new Student(103, "Priya", "priya@gmail.com", "Python", 21));
 
